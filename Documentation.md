@@ -16,8 +16,8 @@ Here you have the attributes that can be configured as part of the library to gi
     * ``:
 
 * `GenJwt`: Class to generate JWTs. The attributes below can be used at the moment of the declaration of the object:
-    * `default_jwt_claims`: This is an attribute that by default is `True` in which to the JWT will be added the claims `username` and `password` in which will be stored the basic auth credentials used to authenticate the main endpoint. If `False` then these two claims will not be added to the JWT.
-    * `registered_claims_only`: This is an attribute that by default is `True` and this make available the vaidations to use only the standard claims in the generation of the JWT and also with this then default claims like `username` and `password` will not be added to the JWT, if you dont want this functionality then just put this attribute in `False` so you can add claims that are not part of the standard of the JWT.
+    * `default_jwt_claims`: This is an attribute that by default is `True` in which to the JWT will be added the claims ***username*** and ***password*** in which will be stored the basic auth credentials used to authenticate the main endpoint. If `False` then these two claims will not be added to the JWT.
+    * `registered_claims_only`: This is an attribute that by default is `True` and this make available the vaidations to use only the standard claims in the generation of the JWT and also with this then default claims like ***username*** and ***password*** will not be added to the JWT, if you dont want this functionality then just put this attribute in `False` so you can add claims that are not part of the standard of the JWT.
 
 # Decorators
 Here are going to be the description about the decorators that you can use and configure in the project. Some of them are obligatory to be implemented so minimal functionality can be used and some others are not neccessary at all.
