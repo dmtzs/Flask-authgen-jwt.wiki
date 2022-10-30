@@ -10,7 +10,8 @@ This is a library for generate via API a JWT using first basic authentication to
 <!-- Here the navbar -->
 
 # Classes
-Here you have the attributes that can be configured as part of the library to give more liberty or not about how to implement each class functionality
+Here you have the attributes that can be configured as part of the library to give more liberty or not about how to implement each class functionality.
+Also I need to be clear that it is not necessary to impllement both classes in your API, you can use only one.
 * `DecJwt`: Class to process the JWT. The attributes below can be used at the moment of the declaration of the object:
     * `token_as_attr`: With this attribute you can set the decoded token as an attribute, so you will have a dictionary with all claims inside the token accesible if you need some of the claims inside your API logic further, default is `False` so you should set in `True` if you want to make available the decoded claims of the token.
 
@@ -32,7 +33,10 @@ In the key "key" you should specify a secret phrase to decode the JWT. In the ke
     3. `get_jwt_claims_to_verify`:
 
 * `GenJwt`: Class to generate JWTs
-    1. `enc_dec_jwt_config`: 
+    1. `enc_dec_jwt_config`
+        * Obligatory
+        * Description: This decorator should be implemented with a function in which you should return a dictionary with the keys `key` and `algorithm`.
+In the key "key" you should specify a secret phrase to encode the JWT. In the key "algorithm" you should write the algorithm to use to encode the JWT, this algorithms should be compatible with the pyjwt library.
     2. `get_user_roles`:
     3. `get_basic_auth_credentials`:
     4. `jwt_claims`
