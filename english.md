@@ -12,8 +12,7 @@ This is a library for generate via API a JWT using first basic authentication to
 # Classes
 Here you have the attributes that can be configured as part of the library to give more liberty or not about how to implement each class functionality
 * `DecJwt`: Class to process the JWT. The attributes below can be used at the moment of the declaration of the object:
-    * ``:
-    * ``:
+    * `token_as_attr`: With this attribute you can set the decoded token as an attribute, so you will have a dictionary with all claims inside the token accesible if you need some of the claims inside your API logic further, default is `False` so you should set in `True` if you want to make available the decoded claims of the token.
 
 * `GenJwt`: Class to generate JWTs. The attributes below can be used at the moment of the declaration of the object:
     * `default_jwt_claims`: This is an attribute that by default is `True` in which to the JWT will be added the claims ***username*** and ***password*** in which will be stored the basic auth credentials used to authenticate the main endpoint. If `False` then these two claims will not be added to the JWT.
