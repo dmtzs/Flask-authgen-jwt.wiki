@@ -1,6 +1,6 @@
 <p align="center">
   <h1 align="center" style="margin: 0 auto 0 auto;">Flask JWT library</h1>
-  <h5 align="center" style="margin: 0 auto 0 auto;">Documentation_v1.0.0</h5>
+  <h5 align="center" style="margin: 0 auto 0 auto;">Documentation_v2.0.0</h5>
 </p>
 
 Here you can find documentation in english and some description of the project.
