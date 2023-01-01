@@ -16,6 +16,8 @@ Also I need to be clear that it is not necessary to impllement both classes in y
     * `token_as_attr`: With this attribute you can set the decoded token as an attribute, so you will have a dictionary with all claims inside the token accesible if you need some of the claims inside your API logic further, default is `False` so you should set in `True` if you want to make available the decoded claims of the token.
 
 * `GenJwt`: Class to generate JWTs. Use this class if you need to generate your own JWTs firstly using basic auth.
+    * `rsa_encrypt`: With this attribute default is `False` but you should set it in `True` only if you're using the functionality to generate tokens with a private key with a passphrase to access to the same private key, if not then it is not necessary to set this flag, as I said, default is `False`.
+    * `json_body_token`: This flag by default is in `False`, if you set in `True` then this means that at the moment to put the username and password as part of the creation of the token it will not come from the basic auth credentials, instead of that you need to send to the endpoint in charge of generating the token a json body with the keys `username` and `password` obligatory, if for some reason yo want to change the names of that fields you should use the respective decorator that changes that that is described below.
 
 # Decorators
 Here are going to be the description about the decorators that you can use and configure in the project. Some of them are obligatory to be implemented so minimal functionality can be used and some others are not neccessary at all.
