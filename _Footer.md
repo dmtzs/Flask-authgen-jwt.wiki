@@ -1,3 +1,3 @@
 <footer>
-    Flask-authgen-jwt &copy; Diego Martinez and Guillermo Ortega
+    Flask-authgen-jwt &copy; Diego Martinez
 </footer>
